@@ -16,11 +16,10 @@
 
 ## 工程结构
 
-游戏使用 Next.js、React 和 TypeScript。`src/content` 管理剧情与选项，`src/features` 进行分支推进和状态计算，`src/data` 将关键选择汇入画像。`src/components` 呈现驿站、章节和手账，`src/app/api` 提供知乎检索与角色对话等服务。
+正式游戏工程使用 Next.js、React 和 TypeScript。`src/content` 管理剧情与选项，`src/features` 进行分支推进和状态计算，`src/data` 将关键选择汇入画像。`src/components` 呈现驿站、章节和手账，`src/app/api` 提供知乎检索与角色对话等服务。
 
+## 最新素材包
 
-## 完整游戏与源码
+[查看最新素材包](https://github.com/wqyang0517-creator/huawai-xianyin/releases/latest)
 
-[下载完整游戏和素材](https://github.com/wqyang0517-creator/huawai-xianyin/releases/latest) · [下载可编辑源码](./huawai-xianyin-editable-source-2026.12.07.zip)
-
-在发行页的 Assets 中选择 `huawai-xianyin-game-2026.12.07.zip`。解压后，用 Node.js 24 或更高版本运行 `node start.mjs`，在浏览器打开 `http://127.0.0.1:3180/` 即可游玩。随包手账支持本地阅读检索，实时知乎检索及智能陪练可在正式站体验。发行包内的 README 列有构建方法、版本差异与素材署名。
+素材包收录场景、角色、道具、视频、玉佩模型及可再分发的音频和字体。解压后可在 `README.md` 查看目录与许可。体验游戏请打开上方的在线试玩入口。
